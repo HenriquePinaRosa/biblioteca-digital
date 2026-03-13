@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: book-service
+
+  datasource:
+    url: jdbc:postgresql://34.175.79.53:5432/bibliotecadb
+    username: biblioteca
+    password: Biblioteca123.
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+
+  data:
+    mongodb:
+      uri: mongodb+srv://biblioteca:Biblioteca123.@cluster0.uj6hnvd.mongodb.net/biblioteca?retryWrites=true&w=majority
+
+server:
+  port: 8080
